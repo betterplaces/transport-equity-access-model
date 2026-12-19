@@ -1,7 +1,9 @@
 cff-version: 1.2.0
 message: "If you use TEAM, please cite it as below."
 title: "TEAM: Transport Equity and Access Model"
-version: 0.12.1
+type: software
+version: 0.12.2
+date-released: "2026-12-20"
 abstract: >-
   Travel times from every populated part of twenty New Zealand cities and
   towns, with the land that commutes into them, to everyday services and jobs by walking, low-stress cycling and public
@@ -15,8 +17,9 @@ authors:
     given-names: Timothy F.
     affiliation: "Better Places Lab, Waipapa Taumata Rau | University of Auckland"
     email: t.welch@auckland.ac.nz
+    orcid: "https://orcid.org/0000-0002-9789-0630"
 license: MIT
-repository-code: "https://github.com/squirmen/transport-equity-access-model"
+repository-code: "https://github.com/betterplaces/transport-equity-access-model"
 url: "https://team.tfwelch.com"
 keywords:
   - accessibility

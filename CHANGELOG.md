@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.12.2 (20 December 2026)
+
+Citation only; the tool and its data are unchanged. Each release is now
+archived on Zenodo with its own DOI, so TEAM can be cited by version.
+`.zenodo.json` gives the record's title, author (with ORCID), licence and
+keywords, and `CITATION.cff` points at the repository's current home,
+github.com/betterplaces/transport-equity-access-model.
+
 ## 0.12.1 (13 November 2026)
 
 Map symbols that say what they are, picking a school, and the 20 school
